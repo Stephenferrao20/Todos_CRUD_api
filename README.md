@@ -49,7 +49,8 @@ The server starts on `http://localhost:4000` by default.
 
 ### Deployment
 
-- Use `npm start` and point your host (Render/Railway/Heroku) to `backend/server.js`
+- Deployed at: **https://todos-crud-api.vercel.app/**
+- Use `npm start` and point your host (Vercel/Render/Railway/Heroku) to `backend/server.js`
 - Set the `PORT` environment variable provided by the host
 
 ### Testing Tips
